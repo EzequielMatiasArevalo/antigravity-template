@@ -1,0 +1,50 @@
+# Antigravity local state & overrides
+.agents/tmp/
+.agents/local/
+.agents/*.local.json
+.agents/rules/*.local.md
+AGENTS.local.md
+GEMINI.local.md
+
+# Claude Code local state (if co-used)
+.claude/settings.local.json
+.claude/worktrees/
+.claude/tmp/
+CLAUDE.local.md
+
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+
+# Terraform / OpenTofu
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+plan.txt
+crash.log
+
+# Python / ML / Data / Node / Editors
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+mlruns/
+dbt_packages/
+logs/
+node_modules/
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json

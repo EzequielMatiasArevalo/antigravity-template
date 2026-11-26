@@ -1,0 +1,53 @@
+{
+  "workspace-session-snapshot": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/session_start.py",
+        "timeout": 15
+      }
+    ]
+  },
+  "workspace-command-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/guard_command.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "workspace-file-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "read_file|edit_file|write_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/protect_files.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "workspace-auto-formatter": {
+    "PostToolUse": [
+      {
+        "matcher": "edit_file|write_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/format_on_edit.py",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

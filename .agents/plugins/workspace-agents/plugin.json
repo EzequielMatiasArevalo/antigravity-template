@@ -1,0 +1,12 @@
+{
+  "name": "workspace-agents",
+  "displayName": "Workspace Specialist Subagents",
+  "version": "1.0.0",
+  "description": "Domain-specialized engineering subagents (SE, ML, Data Science, Data Engineering, GenAI, IaC, SRE, Security, FinOps) plus auto-generated per-repo experts.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Clone a git repository under repo/ and generate its agent memory",
+    "Run a parallel code, security, and test review on recent changes",
+    "Draft an Architecture Decision Record comparing design options"
+  ]
+}

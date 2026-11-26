@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "workspace-terraform": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "hashicorp/terraform-mcp-server"],
+      "disabled": true
+    },
+    "workspace-aws-docs": {
+      "command": "uvx",
+      "args": ["awslabs.aws-documentation-mcp-server@latest"],
+      "disabled": true
+    }
+  }
+}

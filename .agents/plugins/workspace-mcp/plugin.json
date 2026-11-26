@@ -1,0 +1,13 @@
+{
+  "name": "workspace-mcp",
+  "displayName": "Workspace MCP Integrations",
+  "version": "1.0.0",
+  "description": "Optional team MCP servers (Terraform Registry, AWS Documentation) scoped to this workspace. Ships disabled until needed.",
+  "logo": "assets/logo.svg",
+  "disabled": true,
+  "suggestedPrompts": [
+    "Look up the latest Terraform provider schema for AWS S3 bucket encryption",
+    "Search official AWS documentation for IAM OIDC federation best practices",
+    "Verify provider arguments before running /iac-change"
+  ]
+}
